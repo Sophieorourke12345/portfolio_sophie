@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 5 – Study Analysis & Findings</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+<button onclick="history.back()" class="back-btn">⬅ Back</button>
+<header>
+    <h1>Sophie O'Rourke</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<div class="page project-page">
+
+    <!-- HERO -->
+    <section class="project-hero">
+        <h2 class="project-title">Project 5 — Research Analysis with SPSS - Personality & Nature Connectedness</h2>
+        <p class="project-subtitle">
+            This project presents a summary of my recent Research and Statistics assignment, which used quantitative and qualitative approaches to explore how personality traits and sensory sensitivity contribute to differences in people’s connection to nature.
+        </p>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="study-section">
+        <h3 class="study-heading">Introduction</h3>
+        <p>
+            This study analysed data from <strong>1,000 participants</strong> to investigate the psychological predictors
+            of <strong>nature relatedness</strong>—the degree to which individuals feel emotionally and cognitively
+            connected to the natural world. Participants completed three validated psychological questionnaires:
+        </p>
+        <ul>
+            <li><strong>NR‑6</strong> — Nature Relatedness</li>
+            <li><strong>HSP‑12</strong> — Sensory Processing Sensitivity</li>
+            <li><strong>TIPI</strong> — Big Five Personality Traits (focusing on <strong>Openness</strong> and
+                <strong>Emotional Stability</strong>)</li>
+        </ul>
+        <p>
+            The study tested whether <strong>Openness</strong> is associated with feeling connected to nature, and whether
+            <strong>Openness</strong>, <strong>Emotional Stability</strong>, and <strong>Sensory Sensitivity</strong>
+            together predict nature relatedness. This allowed examination of both simple relationships
+            (correlations) and combined predictive power (multiple regression).
+        </p>
+    </section>
+
+    <!-- METHOD -->
+    <section class="study-section">
+        <h3 class="study-heading">Method</h3>
+
+        <div class="study-block">
+            <h4>Participants</h4>
+            <p>
+                The dataset included <strong>1,000 adults</strong> who completed the questionnaires online. Responses were
+                screened to ensure that all values fell within valid ranges and that each case represented a complete,
+                usable data point.
+            </p>
+        </div>
+
+        <div class="study-block">
+            <h4>Design</h4>
+            <p>
+                The study used a <strong>correlational</strong> and <strong>predictive</strong> design. Nature
+                relatedness (NR‑6 total score) was treated as the outcome variable. Openness, Emotional Stability (from
+                TIPI), and Sensory Sensitivity (HSP‑12 total score) were used as predictor variables in a multiple
+                regression model.
+            </p>
+        </div>
+
+        <div class="study-block">
+            <h4>Materials</h4>
+            <p>
+                Participants completed:
+            </p>
+            <ul>
+                <li><strong>NR‑6</strong> to measure nature relatedness.</li>
+                <li><strong>HSP‑12</strong> to measure sensory processing sensitivity.</li>
+                <li><strong>TIPI</strong> to measure Big Five traits, with a focus on Openness and Emotional Stability.</li>
+            </ul>
+        </div>
+
+        <div class="study-block">
+            <h4>Procedure & Data Cleaning</h4>
+            <p>
+                Data were cleaned before analysis. Irrelevant variables (reaction times, device data, unused demographics)
+                were removed. All questionnaire responses were checked for valid ranges, and TIPI items were
+                reverse‑scored where required. Total scores were created for NR‑6 and HSP‑12, and paired TIPI items were
+                averaged to form trait scores. Mild outliers were identified using boxplots and retained as valid
+                responses.
+            </p>
+            <p>
+                Assumption checks included visual inspection of histograms and P–P plots to assess normality, scatterplots
+                to confirm linear relationships, and residual plots to ensure that regression assumptions were met.
+            </p>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="study-section">
+        <h3 class="study-heading">Results</h3>
+        <p>
+            The analysis combined <strong>Pearson correlations</strong> and <strong>multiple regression</strong> to
+            examine both simple associations and the unique contribution of each predictor.
+        </p>
+
+        <!-- IMAGE PLACEHOLDERS FOR GRAPHS -->
+         <div class="study-image">
+            <img src="/static/images/scatterplot.jpg.png" alt="Scatterplot: Openness vs Nature Relatedness">
+            <p class="image-caption">Graph 1 — Openness vs Nature Relatedness (scatterplot)</p>
+        </div>
+
+        <div class="study-image">
+            <img src="/static/images/coefficients.png" alt="Regression Coefficients Table">
+            <p class="image-caption">Table 1 — Regression Coefficients</p>
+        </div>
+
+        <div class="study-image">
+            <img src="/static/images/p-plot.jpg.png" alt="P-Plot Distributions">
+            <p class="image-caption">Graph 2 — Distributions of NR‑6, HSP‑12, TIPI traits (P–Plot)</p>
+        </div>
+
+
+        <div class="study-block">
+            <h4>Pearson Correlation</h4>
+            <p>
+                There was a <strong>positive relationship</strong> between Openness and Nature Relatedness:
+            </p>
+            <p>
+                <strong>r = .28, p &lt; .001</strong>
+            </p>
+            <p>
+                People higher in Openness tended to feel more connected to nature.
+            </p>
+        </div>
+
+        <div class="study-block">
+            <h4>Multiple Regression</h4>
+            <p>
+                A multiple regression model was used to predict Nature Relatedness from Openness, Emotional Stability, and
+                Sensory Sensitivity. The key findings were:
+            </p>
+            <ul>
+                <li><strong>Openness</strong> — a significant predictor of nature relatedness.</li>
+                <li><strong>Emotional Stability</strong> — a small but significant predictor.</li>
+                <li><strong>Sensory Sensitivity</strong> — not a unique predictor when personality traits were included.</li>
+            </ul>
+            <p>
+                This pattern suggests that cognitive and emotional personality traits play a stronger role in nature
+                connectedness than sensory sensitivity alone.
+            </p>
+        </div>
+    </section>
+
+    <!-- DISCUSSION -->
+    <section class="study-section">
+        <h3 class="study-heading">Discussion</h3>
+        <p>
+            The results indicate that <strong>Openness</strong>—a trait linked to curiosity, imagination, and appreciation
+            of new experiences—is meaningfully associated with feeling connected to nature. <strong>Emotional
+            Stability</strong> also contributes, suggesting that individuals who experience fewer negative emotions may be
+            more receptive to natural environments.
+        </p>
+        <p>
+            In contrast, <strong>Sensory Sensitivity</strong>, although intuitively related to environmental
+            responsiveness, did not uniquely predict nature relatedness once personality traits were accounted for.
+        </p>
+        <p>
+            Overall, the study suggests that nature connectedness is shaped more by <strong>cognitive and emotional
+            personality traits</strong> than by sensory sensitivity. This highlights the psychological foundations of
+            environmental engagement and points to personality as a key factor in how people relate to the natural world.
+        </p>
+    </section>
+
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>

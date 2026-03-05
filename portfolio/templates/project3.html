@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 3 – Cognitive Control - Python (OOP)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+<button onclick="history.back()" class="back-btn">⬅ Back</button>
+<header>
+    <h1>Sophie O'Rourke</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<div class="page project-page">
+
+    <section class="project-hero">
+        <h2 class="project-title">Project 3 — Cognitive Control - Python (OOP)</h2>
+        <p class="project-subtitle">
+            An interactive cognitive task built in Python using object‑oriented programming, featuring adaptive difficulty and real‑time reaction measurement.
+        </p>
+    </section>
+        <a href="https://sophieorourkeflankertask.replit.app" class="ctaplay-button" target="_blank">
+            Play the Cognitive Control Task
+        </a>
+    <!-- Overview -->
+    <section class="project-section">
+        <h3>Overview</h3>
+        <p>
+            This project is an interactive cognitive control task built in Python using object‑oriented programming. 
+            Instead of arrows, the task uses strings of letters of varying lengths, requiring the participant to focus 
+            on the <strong>middle character</strong> while ignoring distracting flankers. The task includes multiple rounds, 
+            unlockable difficulty levels, and adaptive rules. It runs directly in the browser through Replit, making it 
+            accessible without installing Python.
+        </p>
+    </section>
+
+    <!-- What the Task Measures -->
+    <section class="project-section">
+        <h3>What the Task Measures</h3>
+        <p>
+            The task assesses selective attention, inhibition, and processing speed. On each trial, the participant sees 
+            a string of letters (3, 5, 7, or 9 characters). Only the <strong>middle letter</strong> determines the correct response:
+        </p>
+
+        <ul class="project-list">
+            <li>If the middle letter is <strong>X</strong> or <strong>C</strong>, press <strong>A</strong></li>
+            <li>If the middle letter is <strong>B</strong> or <strong>V</strong>, press <strong>L</strong></li>
+        </ul>
+
+        <p>
+            The surrounding letters may match or conflict with the middle letter, creating congruent and incongruent trials. 
+            Reaction time and accuracy differences across these conditions reflect cognitive control.
+        </p>
+    </section>
+
+    <!-- Progressive Difficulty -->
+    <section class="project-section">
+        <h3>Adaptive Difficulty & Unlockable Modes</h3>
+        <p>
+            The task includes progressive difficulty to increase engagement and challenge:
+        </p>
+
+        <ul class="project-list">
+            <li><strong>After Round 2:</strong> The task may switch to <strong>real words</strong> where the middle letter still determines the response.</li>
+            <li><strong>After 3 perfect rounds:</strong> A new <strong>Numbers Mode</strong> unlocks.</li>
+        </ul>
+
+        <p>In Numbers Mode:</p>
+        <ul class="project-list">
+            <li>If the middle digit is <strong>1</strong> or <strong>3</strong>, press <strong>A</strong></li>
+            <li>If the middle digit is <strong>2</strong> or <strong>4</strong>, press <strong>L</strong></li>
+        </ul>
+    </section>
+
+    <!-- What I Built -->
+    <section class="project-section">
+        <h3>What I Built</h3>
+        <ul class="project-list">
+            <li>Randomised letter strings of varying lengths</li>
+            <li>Congruent and incongruent trial generation</li>
+            <li>Millisecond‑accurate reaction time measurement</li>
+            <li>Accuracy tracking across rounds</li>
+            <li>Unlockable difficulty levels (words mode, numbers mode)</li>
+            <li>Clear instructions and user‑friendly flow</li>
+            <li>End‑of‑task performance summary</li>
+            <li>Browser‑playable version hosted on Replit</li>
+        </ul>
+    </section>
+
+    <!-- OOP -->
+    <section class="project-section">
+        <h3>How This Demonstrates Object‑Oriented Programming</h3>
+        <p>
+            I structured the program using OOP to keep the logic clean, modular, and scalable. Each component of the task 
+            is represented as a class, mirroring how real experimental frameworks (like PsychoPy) are designed.
+        </p>
+
+        <ul class="project-list">
+            <li>Stimulus classes for letters, words, and numbers</li>
+            <li>Trial classes handling timing, correctness, and response logic</li>
+            <li>Experiment controller managing rounds, progression, and unlocks</li>
+            <li>Encapsulation to keep logic self‑contained</li>
+            <li>Inheritance to extend behaviour for new modes</li>
+            <li>Abstraction to simplify the main experiment loop</li>
+        </ul>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="project-section">
+        <h3>Technical Skills Demonstrated</h3>
+        <ul class="project-list">
+            <li>Python programming</li>
+            <li>Object‑oriented design</li>
+            <li>Reaction‑time measurement</li>
+            <li>Randomisation and trial generation</li>
+            <li>Input handling</li>
+            <li>Multi‑round progression logic</li>
+            <li>Clean console‑based UI</li>
+            <li>Hosting Python applications online</li>
+        </ul>
+
+        <h3>Design & Communication Skills Demonstrated</h3>
+        <ul class="project-list">
+            <li>Clear instructions and task flow</li>
+            <li>Readable output and feedback</li>
+            <li>Human‑centred explanation of rules</li>
+            <li>Structured information architecture</li>
+            <li>Ability to translate cognitive concepts into interactive digital tools</li>
+        </ul>
+    </section>
+
+    <!-- Play Button -->
+    <section class="project-section">
+    <div class="task-center">
+        <h3>Try the Task</h3>
+
+        <a href="https://sophieorourkeflankertask.replit.app" class="ctaplay-button" target="_blank">
+            Play the Cognitive Control Task
+        </a>
+    </div>
+</section>
+
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>

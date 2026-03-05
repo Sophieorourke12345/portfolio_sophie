@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 1 – Portfolio Development</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <button onclick="history.back()" class="back-btn">⬅ Back</button>
+
+<header>
+    <h1>Sophie O'Rourke</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<div class="page project-page">
+
+    <section class="project-hero">
+        <h2 class="project-title">Project 1 – Portfolio Development </h2>
+        <p class="project-subtitle">
+            Building structured, human‑centred digital experiences using HTML, CSS, JavaScript, and object‑oriented programming principles.
+        </p>
+    </section>
+
+    <!-- Challenge -->
+    <section class="project-section">
+        <h3>The Challenge</h3>
+        <p>
+            I wanted to build a clean, intuitive, and well‑structured information website that demonstrates my 
+            understanding of programming fundamentals, front‑end development, and clear communication. 
+            The goal was to create a portfolio that reflects both technical skill and human‑centred design.
+        </p>
+
+        <ul class="project-list">
+            <li>Designing a clear, structured information flow</li>
+            <li>Building reusable components using object‑oriented thinking</li>
+            <li>Creating a consistent visual identity with CSS</li>
+            <li>Adding interactive behaviour with JavaScript</li>
+            <li>Ensuring the site is readable, accessible, and intuitive</li>
+            <li>Balancing technical detail with simplicity and clarity</li>
+        </ul>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="project-section">
+        <h3>Technologies & Concepts Used</h3>
+
+        <h4>HTML — Structure & Semantics</h4>
+        <p>
+            I used semantic HTML to create a clear hierarchy of information. This improves accessibility, 
+            readability, and SEO, while making the codebase easier to maintain.
+        </p>
+
+        <h4>CSS — Styling & Layout</h4>
+        <p>
+            I built a consistent visual system using cascading style sheets, focusing on:
+        </p>
+        <ul class="project-list">
+            <li>Typography hierarchy</li>
+            <li>Colour palette and brand consistency</li>
+            <li>Responsive layout</li>
+            <li>Reusable classes for spacing and alignment</li>
+            <li>Hover states and interactive feedback</li>
+        </ul>
+
+        <h4>JavaScript — Behaviour & Interaction</h4>
+        <p>
+            JavaScript powers the interactive elements of the site, including:
+        </p>
+        <ul class="project-list">
+            <li>Smooth scrolling</li>
+            <li>Dynamic abstract SVG backgrounds</li>
+            <li>Hover animations on project cards</li>
+            <li>Reusable functions for drawing shapes and handling events</li>
+        </ul>
+
+        <h4>Object‑Oriented Programming</h4>
+        <p>
+            I applied OOP principles to structure my JavaScript in a modular, reusable way. 
+            This includes separating concerns, using functions as components, and designing 
+            code that is easy to extend as the portfolio grows.
+        </p>
+        <ul class="project-list">
+            <li>Encapsulation — grouping related behaviour</li>
+            <li>Reusability — functions that work across pages</li>
+            <li>Abstraction — hiding complexity behind simple calls</li>
+            <li>Scalability — adding new project pages without rewriting code</li>
+        </ul>
+
+        <h4>Python & Flask — Backend Structure</h4>
+        <p>
+            Although this project focuses on front‑end design, the website itself is powered by 
+            <strong>Python</strong> using the <strong>Flask</strong> framework. I use Python to handle 
+            routing, page rendering, and the overall structure of the application. This keeps the site 
+            organised, scalable, and easy to extend as I add more projects, and it demonstrates my ability 
+            to work across both front‑end and back‑end technologies.
+        </p>
+
+        <pre class="code-block">
+@app.route("/projects")
+def projects():
+    return render_template("projects.html")
+        </pre>
+
+    </section>
+
+    <!-- Information Architecture -->
+    <section class="project-section">
+        <h3>Information Architecture & Communication</h3>
+        <p>
+            A major focus of this project was clarity. I designed the site so that information flows naturally, 
+            with each section building on the last. This mirrors how I think about communication in general: 
+            structured, intentional, and human‑centred.
+        </p>
+
+        <ul class="project-list">
+            <li>Clear navigation and page hierarchy</li>
+            <li>Readable typography and spacing</li>
+            <li>Consistent layout across pages</li>
+            <li>Short, meaningful descriptions</li>
+            <li>Visual cues that guide the user</li>
+        </ul>
+    </section>
+
+    <!-- Results -->
+    <section class="project-section">
+        <h3>Impact & Results</h3>
+
+        <h4>Technical Outcomes</h4>
+        <ul class="project-list">
+            <li>A fully functioning multi‑page website</li>
+            <li>Reusable JavaScript components</li>
+            <li>Clean, scalable CSS architecture</li>
+            <li>Improved understanding of OOP principles</li>
+        </ul>
+
+        <h4>Design & UX Outcomes</h4>
+        <ul class="project-list">
+            <li>Clear, intuitive information flow</li>
+            <li>Consistent visual identity</li>
+            <li>Interactive elements that feel natural</li>
+            <li>A portfolio that reflects both logic and creativity</li>
+        </ul>
+
+        <h4>Personal Development</h4>
+        <ul class="project-list">
+            <li>Stronger programming foundations</li>
+            <li>Better understanding of front‑end architecture</li>
+            <li>Improved ability to communicate complex ideas simply</li>
+            <li>A deeper appreciation for the balance between design and code</li>
+        </ul>
+    </section>
+
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>
